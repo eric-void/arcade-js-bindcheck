@@ -1,0 +1,12 @@
+# Local configuration for arcade-js-bindcheck.sh
+# This file must be located in the same directory as the script.
+
+# Default list of IDs to use if no arguments are provided.
+# Separate IDs with a space.
+DEFAULT_ID_LIST="6.1.2 6.1.3 6.1.4"
+
+# Maximum wait time in seconds for bind/unbind operations.
+# MAX_WAIT=10
+
+# Driver path (uncomment to override if different).
+# USB_DRIVER_PATH="/sys/bus/usb/drivers/usb"
